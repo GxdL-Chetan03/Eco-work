@@ -1,0 +1,346 @@
+.boy {
+
+
+background-color: rgb(108, 211, 105);
+
+
+}
+
+
+
+
+.logop {
+    font-size: 32px;
+    color: rgb(53, 12, 128);
+    position: absolute;
+    left: 150px;
+    z-index: 1;
+    top: 65px;
+
+}
+
+.but1 {
+    width: 90%;
+    height: 25px;
+    background-color: aliceblue;
+    position: relative;
+    gap: 60px;
+    display: flex;
+    left: 60px;
+    padding: 15px;
+    border-radius: 20px;
+    justify-content: center;
+    font-size: 19px;
+
+}
+
+.but3 {
+    padding: 50px;
+}
+
+.but2 {
+    position: relative;
+    top: -42px;
+    left: 1050px;
+    background-color: green;
+    height: 30px;
+    width: 100px;
+    border-radius: 20px;
+    color: white;
+
+}
+
+.but1 a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.box1 {
+
+    width: 85%;
+    background-size: 1153px;
+    height: 480px;
+    background-image: url(https://i.pinimg.com/736x/76/26/72/7626727868ded026aa7a356153915915.jpg);
+    background-repeat: no-repeat;
+    background-position: 56%;
+    position: relative;
+    top: -125px;
+    left: 113px;
+    z-index: -1;
+    box-sizing: border-box;
+}
+
+.box2 {
+    color: white;
+    position: relative;
+    top: 80px;
+    left: 75px;
+    font-size: 25px;
+}
+
+.box3 {
+    background-color: green;
+    position: relative;
+    top: 100px;
+    height: 35px;
+    width: 150px;
+    border-radius: 30px;
+    left: 77px;
+
+}
+
+.search {
+    width: 75%;
+    background-color: #99be5d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+    top: -180px;
+    border-radius: 30px;
+    left: 150px;
+    gap: 5%;
+
+}
+
+.search input{
+border-radius: 20px;
+height: 20px;
+
+}
+.search button{
+border-radius: 20px;
+height: 30px;
+width: 110px;
+background-color: green;
+}
+
+
+
+
+.backmain {
+    background-color: rgb(243, 239, 239);
+    height: 350px;
+    width: 85%;
+    position: relative;
+    top: -220px;
+    left: 113px;
+    z-index: -1;
+}
+
+.heading2 {
+    position: relative;
+    top: -190px;
+    left: 650px;
+    font-size: 30px;
+
+
+}
+
+.pera2 {
+    position: relative;
+    top: -190px;
+    left: 620px;
+    font-size: 18px;
+    /* font-weight: lighter; */
+    font-weight: -20;
+}
+
+.butt2 {
+    gap: 5px;
+    display: flex;
+    position: relative;
+top: -180px;
+left: 650px;
+
+
+}
+
+.butt2 button {
+    background-color: green;
+    height: 30px;
+    width: 140px;
+    border-radius: 20px;
+}
+
+.img2{
+background-image: url(https://cdn.shopify.com/s/files/1/0656/3207/6043/files/desk_202a4ab2-578a-4ab9-817d-0bb4182e5450.jpg?v=1775130911);
+height: 220px;
+width: 280px;
+position: relative;
+top: 80px;
+left: 90px;
+border: rgb(248, 241, 197) solid 10px;
+}
+
+.lastback{
+background-color: rgb(175, 236, 173);
+height: 500px;
+width: 85%;
+position: relative;
+top: -241px;
+left: 113px;
+}
+
+
+.mainlast{
+display: flex;
+gap: 70px;
+position: relative;
+left: 90px;
+top: 25px;
+
+}
+
+.lastback h1{
+height: 40px;
+width: 370px;
+/* background-color: rgb(142, 206, 24); */
+position: relative;
+top: 10px;
+left: 350px;
+}
+
+.a{
+background-color: white;
+height: 350px;
+width: 270px;
+position: relative;
+
+
+border-radius: 20px;
+}
+
+.a button{
+border-radius: 20px;
+width: 90px;
+height: 27px;
+background-color: green;
+position: relative;
+top: -23px;
+left: 3px;
+}
+
+.b{
+background-image: url(https://www.shutterstock.com/image-photo/big-family-house-pathway-door-260nw-2239247723.jpg);
+height: 170px;
+width: 270px;
+position: relative;
+top: px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+}
+ .a h2{
+width: 210px;
+height: 50px;
+font-size: 19px;
+position: relative;
+top: -5px;
+left: 7px;
+
+}
+  .pera3{
+position: relative;
+top: -18px;
+left: 7px;
+ }
+
+.c{
+background-color: white;
+height: 350px;
+width: 270px;
+border-radius: 20px;
+
+}
+
+
+.c button{
+border-radius: 20px;
+width: 90px;
+height: 27px;
+background-color: green;
+position: relative;
+top: -2px;
+left: 3px;
+    
+}
+  .pera4{
+position: relative;
+top: -13px;
+left: 7px;
+ }
+
+
+ .c h2{
+font-size: 20px;
+position: relative;
+top: -7px;
+left: 5px;
+
+ }
+
+.d{
+background-image: url(https://static.vecteezy.com/system/resources/thumbnails/049/143/568/small/a-wet-porch-with-dark-gray-siding-a-red-wooden-staircase-and-a-path-leading-through-a-lush-green-yard-with-a-view-of-a-house-with-light-brown-siding-photo.jpeg);
+height: 170px;
+width: 270px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px
+
+}
+
+
+.e{
+background-color: white;
+height: 350px;
+width: 270px;
+border-radius: 20px;
+}
+
+.e button{
+border-radius: 20px;
+width: 90px;
+height: 27px;
+background-color: green;
+position: relative;
+top: -25px;
+left: 3px;
+    
+}
+  .pera5{
+position: relative;
+top: -40px;
+left: 7px;
+ }
+
+ .e h2{
+width: 210px;
+height: 50px;
+font-size: 19px;
+position: relative;
+top: -5px;
+left: 7px;
+
+}
+
+
+ 
+
+.f{
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3tegqr3eYmDVseiN9DIXTRboR77aHlsDQ7w&s);
+height: 170px;
+width: 270px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px
+}
+
+
+
+
+
+
+
+
+
+
